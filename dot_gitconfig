@@ -1,0 +1,14 @@
+# authored by: Ansul Kumar <anshulkumarg0re@gmail.com> 2026
+[core]
+  fileMode = true
+	editor = vim
+[user]
+	email = anshulkumarg0re@gmail.com
+	name = tchaikovsky1984
+[filter "lfs"]
+  clean = git-lfs clean -- %f
+  smudge = git-lfs smudge -- %f
+  process = git-lfs filter-process
+  required = true
+[url "git@github.com:"]
+	insteadOf = https://github.com/

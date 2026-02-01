@@ -1,0 +1,41 @@
+#! /bin/sh
+# authored by: Ansul Kumar <anshulkumarg0re@gmail.com> 2026
+
+# -----[Autostart Applications]-----
+pgrep -x sxhkd > /dev/null || sxhkd &
+picom & # Compositor
+flashfocus & # Shows active windows
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 & # Manages GUI authenatication
+bash ~/.config/polybar/launch.sh & # Status Bar
+#xautolock -time 5 -locker "systemctl suspend" -detectsleep & # Autolock laptop
+fcitx5 &
+
+# -----[Wallpaper]-----
+feh --bg-fill ~/pictures/wallpapers/"creation_of_adam.jpeg"&
+
+# -----[BSPWM Configuration]-----
+bspc monitor -d α β γ δ ε ζ η 
+bspc config border_width         2
+bspc config window_gap           6
+bspc config split_ratio          0.5
+bspc config borderless_monocle   true
+bspc config gapless_monocle      true
+
+# -----[Border Colors]-----
+COLOR="#666666" # Tokyo Night
+SC_COLOR="#333333" # Poimandres
+# COLOR="#2E3440" # Invisible Nord Border
+# COLOR="#3B4252" # Lighter Nord Border
+# COLOR="#5E81AC" # Bright Nord Border
+
+bspc config focused_border_color "$COLOR"
+bspc config active_border_color  "$COLOR"
+bspc config normal_border_color  "$SC_COLOR"
+
+# -----[Window Rules]-----
+bspc rule -a zoom state=floating
+bspc rule -a feh state=floating rectangle=1000x500+0+0 center=true
+bspc rule -a Google-chrome rectangle=800x1000+0+0 center=true
+bspc rule -a Thunar rectangle=850x450+0+0 center=true
+bspc rule -a kitty rectangle=700x470+0+0 center=true
+bspc rule -a mpv state=floating center=true
