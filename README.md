@@ -9,11 +9,12 @@ This repository contains my personal configuration files for creating a cohesive
 
 <p align="center">
   <img alt="OS" src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?logo=arch-linux&logoColor=white">
-  <img alt="Window Manager" src="https://img.shields.io/badge/WM-bspwm-3498db">
-  <img alt="Shell" src="https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnu-bash&logoColor=white">
-  <img alt="Terminal" src="https://img.shields.io/badge/Terminal-Kitty-9b59b6">
+  <img alt="Display Server" src="https://img.shields.io/badge/DS-xorg-black?logo=xdotorg&logoColor=white">
+  <img alt="Window Manager" src="https://img.shields.io/badge/WM-bspwm-df5689?logo=bspwm">
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-Bash-yellow?logo=gnu-bash&logoColor=white">
+  <img alt="Terminal" src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/tchaikovsky1984/dotfiles/arch/assets/kitty_badge.json">
   <img alt="Editor" src="https://img.shields.io/badge/Editor-Neovim-57A143?logo=neovim&logoColor=white">
-  <img alt="Managed with" src="https://img.shields.io/badge/Managed%20by-chezmoi-3399FF">
+  <img alt="Managed with" src="https://img.shields.io/badge/Managed%20by-chezmoi-fd8956">
 </p>
 
 ## Structure Explained
